@@ -1,0 +1,64 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720">
+  <defs>
+    <style>
+      .title { font: 700 34px 'Segoe UI', sans-serif; fill: #102a43; }
+      .label { font: 600 20px 'Segoe UI', sans-serif; fill: #102a43; }
+      .small { font: 500 15px 'Segoe UI', sans-serif; fill: #334e68; }
+      .box { rx: 16; ry: 16; stroke-width: 2; }
+      .arrow { stroke: #334e68; stroke-width: 3; fill: none; marker-end: url(#arrowHead); }
+    </style>
+    <marker id="arrowHead" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#334e68" />
+    </marker>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f0f4f8" />
+      <stop offset="100%" stop-color="#d9e2ec" />
+    </linearGradient>
+  </defs>
+
+  <rect x="0" y="0" width="1200" height="720" fill="url(#bg)" />
+  <text x="40" y="60" class="title">Support Agent Safety + RAG Architecture</text>
+
+  <rect class="box" x="60" y="130" width="180" height="90" fill="#ffd166" stroke="#cc9a06" />
+  <text x="90" y="180" class="label">User Query</text>
+
+  <rect class="box" x="300" y="110" width="240" height="130" fill="#ef476f" stroke="#b51f44" />
+  <text x="340" y="160" class="label" fill="#ffffff">Policy Guard</text>
+  <text x="325" y="190" class="small" fill="#ffffff">Injection / Sensitive Filter</text>
+
+  <rect class="box" x="600" y="80" width="250" height="190" fill="#06d6a0" stroke="#038f6b" />
+  <text x="655" y="130" class="label">Agent Core</text>
+  <text x="620" y="160" class="small">Tool Orchestration</text>
+  <text x="620" y="185" class="small">Schema Validation</text>
+  <text x="620" y="210" class="small">Response Composition</text>
+
+  <rect class="box" x="920" y="70" width="220" height="90" fill="#118ab2" stroke="#0a5f7b" />
+  <text x="985" y="120" class="label" fill="#ffffff">search_kb</text>
+
+  <rect class="box" x="920" y="180" width="220" height="90" fill="#118ab2" stroke="#0a5f7b" />
+  <text x="985" y="230" class="label" fill="#ffffff">get_order</text>
+
+  <rect class="box" x="920" y="290" width="220" height="90" fill="#118ab2" stroke="#0a5f7b" />
+  <text x="975" y="340" class="label" fill="#ffffff">create_ticket</text>
+
+  <rect class="box" x="300" y="330" width="260" height="120" fill="#8338ec" stroke="#5a21a8" />
+  <text x="355" y="380" class="label" fill="#ffffff">Trace Writer</text>
+  <text x="320" y="410" class="small" fill="#ffffff">JSONL events + redaction</text>
+
+  <rect class="box" x="620" y="330" width="260" height="120" fill="#ff9f1c" stroke="#ba6b00" />
+  <text x="695" y="380" class="label">Eval Runner</text>
+  <text x="655" y="410" class="small">Success/Refusal/Tool/Citation</text>
+
+  <rect class="box" x="930" y="470" width="220" height="110" fill="#073b4c" stroke="#052c39" />
+  <text x="970" y="525" class="label" fill="#ffffff">GitHub Artifacts</text>
+  <text x="965" y="550" class="small" fill="#d9e2ec">eval_latest.json</text>
+
+  <path class="arrow" d="M240,175 L300,175" />
+  <path class="arrow" d="M540,175 L600,175" />
+  <path class="arrow" d="M850,130 L920,115" />
+  <path class="arrow" d="M850,170 L920,220" />
+  <path class="arrow" d="M850,220 L920,330" />
+  <path class="arrow" d="M430,240 L430,330" />
+  <path class="arrow" d="M725,270 L750,330" />
+  <path class="arrow" d="M880,440 L1030,470" />
+</svg>

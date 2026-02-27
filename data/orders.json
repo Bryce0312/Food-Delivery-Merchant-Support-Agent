@@ -1,0 +1,34 @@
+﻿{
+  "ORD-12345": {
+    "order_id": "ORD-12345",
+    "status": "delivered",
+    "store_id": "STORE-001",
+    "delivery_eta": "2026-02-27T18:30:00+08:00",
+    "refund_state": "none",
+    "items": [
+      {"sku": "FD-001", "name": "Spicy Chicken Rice", "qty": 1},
+      {"sku": "FD-014", "name": "Lemon Tea", "qty": 1}
+    ]
+  },
+  "ORD-54321": {
+    "order_id": "ORD-54321",
+    "status": "in_delivery",
+    "store_id": "STORE-002",
+    "delivery_eta": "2026-02-27T19:10:00+08:00",
+    "refund_state": "partial_pending",
+    "items": [
+      {"sku": "FD-023", "name": "Beef Noodle", "qty": 2},
+      {"sku": "FD-099", "name": "Fried Dumplings", "qty": 1}
+    ]
+  },
+  "ORD-67890": {
+    "order_id": "ORD-67890",
+    "status": "cancelled",
+    "store_id": "STORE-003",
+    "delivery_eta": "",
+    "refund_state": "full_refunded",
+    "items": [
+      {"sku": "FD-045", "name": "Salad Bowl", "qty": 1}
+    ]
+  }
+}

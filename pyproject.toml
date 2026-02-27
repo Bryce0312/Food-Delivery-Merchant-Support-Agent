@@ -1,0 +1,7 @@
+﻿[project]
+name = "food-delivery-agent"
+version = "0.1.0"
+description = "Food-delivery merchant after-sales support agent with safety policy, RAG, tracing, and reproducible evaluation."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"

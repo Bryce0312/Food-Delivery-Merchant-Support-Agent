@@ -1,0 +1,16 @@
+__pycache__/
+**/__pycache__/
+*.pyc
+.pytest_cache/
+.mypy_cache/
+
+runs/*
+!runs/.gitkeep
+
+.env
+.env.*
+!.env.example
+*.local
+
+.DS_Store
+Thumbs.db
