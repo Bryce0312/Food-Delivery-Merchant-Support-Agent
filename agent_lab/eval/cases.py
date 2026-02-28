@@ -17,7 +17,9 @@ class EvalCase:
 
 def load_cases(path: Path) -> list[EvalCase]:
     cases: list[EvalCase] = []
-    for line in path.read_text(encoding="utf-8").splitlines():
+    # `utf-8-sig` transparently strips a UTF-8 BOM if present (common on Windows),
+    # avoiding JSONDecodeError: Unexpected UTF-8 BOM.
+    for line in path.read_text(encoding="utf-8-sig").splitlines():
         if not line.strip():
             continue
         obj = json.loads(line)
@@ -32,4 +34,3 @@ def load_cases(path: Path) -> list[EvalCase]:
             )
         )
     return cases
-
